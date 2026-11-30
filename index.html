@@ -177,10 +177,49 @@
       display: none;
     }
 
+    /* PROJECTS SLIDER */
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-auto-flow: column;
+      grid-auto-columns: calc((100% - 32px) / 3);
       gap: 16px;
+
+      overflow-x: auto;
+      overflow-y: hidden;
+
+      padding: 8px 2px 14px;
+
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      overscroll-behavior-x: contain;
+
+      scrollbar-width: thin;
+      scrollbar-color: #45454d #1a1a1e;
+    }
+
+    .grid::-webkit-scrollbar {
+      height: 5px;
+    }
+
+    .grid::-webkit-scrollbar-track {
+      background: #1a1a1e;
+      border-radius: 10px;
+    }
+
+    .grid::-webkit-scrollbar-thumb {
+      background: #45454d;
+      border-radius: 10px;
+      transition: background 0.3s ease;
+    }
+
+    .grid::-webkit-scrollbar-thumb:hover {
+      background: #77777d;
+    }
+
+    .project-card {
+      min-width: 0;
+      scroll-snap-align: start;
     }
 
     .card {
@@ -359,7 +398,7 @@
       white-space: nowrap;
     }
 
-    /* PROJECTS */
+    /* PROJECT CARDS */
 
     .project-card {
       display: flex;
@@ -382,18 +421,26 @@
       transform: translateY(-3px);
     }
 
+    .project-info {
+      min-width: 0;
+    }
+
     .project-info h3 {
       font-size: 16px;
       font-weight: 500;
+      line-height: 1.5;
       margin-bottom: 11px;
     }
 
     .project-info p {
       font-size: 13px;
+      line-height: 1.6;
       color: #77777d;
     }
 
     .project-arrow {
+      flex-shrink: 0;
+      margin-left: 12px;
       color: #69696e;
       opacity: 0.45;
       font-size: 20px;
@@ -688,6 +735,10 @@
       .skills-details {
         grid-template-columns: repeat(2, 1fr);
       }
+
+      .grid {
+        grid-auto-columns: calc((100% - 16px) / 2);
+      }
     }
 
     /* MOBILE */
@@ -716,7 +767,19 @@
       }
 
       .grid {
-        grid-template-columns: 1fr;
+        grid-auto-columns: 82%;
+        gap: 12px;
+        padding-bottom: 13px;
+
+        /* Скрываем ползунок на мобильных устройствах */
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      .grid::-webkit-scrollbar {
+        display: none;
+        width: 0;
+        height: 0;
       }
 
       section {
@@ -768,102 +831,33 @@
       }
     }
 
-    @media (max-width: 480px) {
-      .container {
-        width: calc(100% - 32px);
-      }
-
-      .nav-links {
-        gap: 9px;
-      }
-
-      .nav-links a {
-        font-size: 10px;
-      }
-
-      .hero {
-        padding-top: 34px;
-      }
-
-      .hero h1 {
-        font-size: 58px;
-        letter-spacing: -4px;
-      }
-
-      .hero-description {
-        font-size: 14px;
-      }
-
-      .section-heading h2 {
-        font-size: 22px;
-      }
-
-      .card {
-        padding: 24px;
-      }
-
-      .card p {
-        font-size: 13px;
-      }
-
-      .contacts {
-        grid-template-columns: 1fr;
-      }
-
-      .social-link {
-        justify-content: space-between;
-      }
-
-      .footer-content {
-        min-height: 80px;
-      }
-
-      .skills-toggle {
-        padding: 0 19px;
-      }
-
-      .skills-details {
-        padding: 0 19px 24px;
-      }
-
-      .process-list {
-        grid-template-columns: 1fr;
-      }
-    }
-
     /* MOBILE ACCORDION FIX */
 
     @media (max-width: 540px) {
-      .skills-accordion {
-        isolation: isolate;
-        transform: translateZ(0);
-        -webkit-transform: translateZ(0);
+      .skills-content {
+        display: block;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.45s ease;
       }
 
-      .skills-content,
+      .skills-accordion.open .skills-content {
+        max-height: 600px;
+      }
+
       .skills-inner {
-        border: none !important;
-        outline: none !important;
-        box-shadow: none !important;
+        overflow: hidden;
+        min-height: 0;
+        border: 0;
+        outline: 0;
+        box-shadow: none;
         background: transparent;
       }
 
-      .skills-content {
-        overflow: hidden;
-        -webkit-backface-visibility: hidden;
-        backface-visibility: hidden;
-      }
-
-      .skills-inner {
-        transform: translateZ(0);
-        -webkit-transform: translateZ(0);
-        -webkit-mask-image: -webkit-radial-gradient(white, black);
-      }
-
       .skills-details {
-        border: none !important;
-        outline: none !important;
-        box-shadow: none !important;
+        border: 0;
+        outline: 0;
+        box-shadow: none;
       }
     }
 
@@ -1155,7 +1149,7 @@
           <span class="section-number">02 / 05</span>
         </div>
 
-        <div class="grid">
+        <div class="grid" aria-label="Список проектов" tabindex="0">
 
           <a
             href="https://prpzzd.github.io/portfolio/"
@@ -1180,6 +1174,20 @@
             <div class="project-info">
               <h3>NOIR — Coffee & Bakery</h3>
               <p>Сайт кофейни — HTML / CSS / JavaScript</p>
+            </div>
+
+            <span class="project-arrow">↗</span>
+          </a>
+
+          <a
+            href="https://prpzzd.github.io/TASK/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card"
+          >
+            <div class="project-info">
+              <h3>TASK. — Планировщик задач</h3>
+              <p>Интерактивное веб-приложение — HTML / CSS / JavaScript</p>
             </div>
 
             <span class="project-arrow">↗</span>
