@@ -62,7 +62,7 @@
     }
 
     .container {
-      width: min(100% - 60px, 1100px);
+      width: min(100% - 60px, 1160px);
       margin: 0 auto;
     }
 
@@ -79,14 +79,14 @@
     }
 
     .nav {
-      height: 76px;
+      height: 80px;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
 
     .logo {
-      font-size: 19px;
+      font-size: 21px;
       font-weight: 700;
       letter-spacing: -1px;
       color: #f0f0f0;
@@ -95,11 +95,11 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 34px;
+      gap: 32px;
     }
 
     .nav-links a {
-      font-size: 12px;
+      font-size: 13px;
       color: #858589;
       transition: color 0.3s ease;
     }
@@ -111,7 +111,7 @@
     /* HERO */
 
     .hero {
-      min-height: 570px;
+      min-height: 610px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -121,86 +121,41 @@
     .eyebrow {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       color: #77777d;
-      font-size: 11px;
-      letter-spacing: 1.2px;
+      font-size: 12px;
+      letter-spacing: 1.3px;
       text-transform: uppercase;
-      margin-bottom: 30px;
+      margin-bottom: 32px;
     }
 
     .status-dot {
-      width: 6px;
-      height: 6px;
+      width: 7px;
+      height: 7px;
       background: #d7d7d7;
       border-radius: 50%;
       box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
     }
 
     .hero h1 {
-      font-size: clamp(58px, 9vw, 100px);
+      font-size: clamp(64px, 9vw, 108px);
       font-weight: 600;
       letter-spacing: -7px;
       line-height: 1;
       color: #f0f0f0;
-      margin-bottom: 25px;
+      margin-bottom: 28px;
     }
 
     .hero-description {
-      font-size: 14px;
+      font-size: 16px;
       color: #858589;
       letter-spacing: 0.2px;
-      margin-bottom: 38px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      gap: 12px;
-    }
-
-    .hero-button {
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      padding: 14px 17px;
-      border: 1px solid #303035;
-      border-radius: 5px;
-      color: #c4c4c8;
-      font-size: 12px;
-      font-weight: 600;
-      transition:
-        background 0.3s ease,
-        border-color 0.3s ease,
-        color 0.3s ease,
-        transform 0.3s ease;
-    }
-
-    .hero-button:hover {
-      background: #19191d;
-      border-color: #77777d;
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    .button-arrow {
-      color: #69696e;
-      opacity: 0.45;
-      transition:
-        color 0.6s ease,
-        opacity 0.6s ease,
-        transform 0.6s ease;
-    }
-
-    .hero-button:hover .button-arrow {
-      color: #ffffff;
-      opacity: 1;
-      transform: translate(2px, -2px);
     }
 
     /* SECTIONS */
 
     section {
-      padding: 75px 0;
+      padding: 85px 0;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
@@ -208,30 +163,29 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 30px;
+      margin-bottom: 34px;
     }
 
     .section-heading h2 {
-      font-size: 21px;
+      font-size: 24px;
       font-weight: 500;
-      letter-spacing: -0.8px;
+      letter-spacing: -0.9px;
       color: #e8e8e8;
     }
 
     .section-number {
-      font-size: 11px;
-      color: #55555a;
+      display: none;
     }
 
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
+      gap: 16px;
     }
 
     .card {
-      min-height: 180px;
-      padding: 30px;
+      min-height: 195px;
+      padding: 34px;
       background: rgba(20, 20, 23, 0.55);
       border: 1px solid #252529;
       border-radius: 6px;
@@ -250,42 +204,159 @@
     }
 
     .card-label {
-      font-size: 11px;
+      font-size: 12px;
       color: #77777d;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
     .card h3 {
-      font-size: 15px;
+      font-size: 17px;
       font-weight: 500;
       color: #e5e5e7;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .card p {
-      max-width: 430px;
-      font-size: 13px;
-      line-height: 1.8;
+      max-width: 760px;
+      font-size: 14px;
+      line-height: 1.9;
       color: #858589;
     }
 
-    /* TECHNOLOGIES */
+    /* ABOUT */
 
-    .tech-list {
+    .about-card {
+      min-height: auto;
+    }
+
+    .about-card p {
+      max-width: 800px;
+    }
+
+    .about-card p + p {
+      margin-top: 15px;
+    }
+
+    /* SKILLS ACCORDION */
+
+    .skills-accordion {
+      margin-top: 16px;
+      background: rgba(20, 20, 23, 0.55);
+      border: 1px solid #252529;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: border-color 0.3s ease;
+    }
+
+    .skills-accordion:hover {
+      border-color: #414146;
+    }
+
+    .skills-toggle {
+      width: 100%;
+      min-height: 82px;
       display: flex;
-      gap: 9px;
-      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 28px;
+      border: none;
+      background: transparent;
+      color: #e5e5e7;
+      text-align: left;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+
+    .skills-toggle-content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .skills-toggle-title {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .skills-toggle-description {
+      font-size: 12px;
+      color: #77777d;
+    }
+
+    .skills-arrow {
+      font-size: 21px;
+      color: #77777d;
+      transition:
+        transform 0.4s ease,
+        color 0.3s ease;
+    }
+
+    .skills-accordion.open .skills-arrow {
+      transform: rotate(180deg);
+      color: #e5e5e7;
+    }
+
+    .skills-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.45s ease;
+    }
+
+    .skills-accordion.open .skills-content {
+      grid-template-rows: 1fr;
+    }
+
+    .skills-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    .skills-details {
+      padding: 0 28px 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      opacity: 0;
+      transform: translateY(-8px);
+      transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+    }
+
+    .skills-accordion.open .skills-details {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.1s;
+    }
+
+    .skill-group h4 {
+      font-size: 14px;
+      font-weight: 500;
+      color: #e5e5e7;
       margin-bottom: 15px;
     }
 
-    .tech-item {
-      padding: 9px 13px;
-      border: 1px solid #333338;
-      border-radius: 4px;
-      color: #c4c4c8;
-      font-size: 12px;
+    .skill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: #858589;
+    }
+
+    .skill-status {
+      font-size: 11px;
+      color: #69696e;
+      white-space: nowrap;
     }
 
     /* PROJECTS */
@@ -294,8 +365,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      min-height: 125px;
-      padding: 27px 30px;
+      min-height: 140px;
+      padding: 30px 34px;
       background: rgba(20, 20, 23, 0.55);
       border: 1px solid #252529;
       border-radius: 6px;
@@ -312,20 +383,20 @@
     }
 
     .project-info h3 {
-      font-size: 14px;
+      font-size: 16px;
       font-weight: 500;
-      margin-bottom: 10px;
+      margin-bottom: 11px;
     }
 
     .project-info p {
-      font-size: 12px;
+      font-size: 13px;
       color: #77777d;
     }
 
     .project-arrow {
       color: #69696e;
       opacity: 0.45;
-      font-size: 18px;
+      font-size: 20px;
       transition:
         color 0.6s ease,
         opacity 0.6s ease,
@@ -338,25 +409,133 @@
       transform: translate(3px, -3px);
     }
 
+    /* PRICING */
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .price-card {
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      background: rgba(20, 20, 23, 0.55);
+      border: 1px solid #252529;
+      border-radius: 6px;
+      transition:
+        background 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease;
+    }
+
+    .price-card:hover {
+      background: rgba(27, 27, 31, 0.8);
+      border-color: #414146;
+      transform: translateY(-4px);
+    }
+
+    .price-label {
+      font-size: 12px;
+      color: #77777d;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 22px;
+    }
+
+    .price-card h3 {
+      font-size: 17px;
+      font-weight: 500;
+      margin-bottom: 13px;
+    }
+
+    .price-value {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -1px;
+      color: #ededed;
+      margin-bottom: 17px;
+    }
+
+    .price-card p {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #858589;
+    }
+
+    .price-note {
+      margin-top: 22px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: #69696e;
+    }
+
+    /* WORK PROCESS */
+
+    .process-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .process-item {
+      padding: 28px;
+      min-height: 170px;
+      background: rgba(20, 20, 23, 0.55);
+      border: 1px solid #252529;
+      border-radius: 6px;
+      transition:
+        background 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease;
+    }
+
+    .process-item:hover {
+      background: rgba(27, 27, 31, 0.8);
+      border-color: #414146;
+      transform: translateY(-3px);
+    }
+
+    .process-number {
+      display: block;
+      font-size: 12px;
+      color: #69696e;
+      margin-bottom: 26px;
+    }
+
+    .process-item h3 {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 11px;
+    }
+
+    .process-item p {
+      font-size: 12px;
+      line-height: 1.8;
+      color: #858589;
+    }
+
     /* CONTACTS */
 
     .contacts {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 14px;
     }
 
     .social-link {
-      min-height: 65px;
+      min-height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 20px;
+      padding: 0 23px;
       border: 1px solid #303035;
       border-radius: 5px;
       background: transparent;
       color: #c4c4c8;
-      font-size: 12px;
+      font-size: 14px;
       text-align: left;
       transition:
         background 0.3s ease,
@@ -377,7 +556,7 @@
     .social-arrow {
       color: #69696e;
       opacity: 0.4;
-      font-size: 16px;
+      font-size: 18px;
       transition:
         color 0.6s ease,
         opacity 0.6s ease,
@@ -402,12 +581,12 @@
     /* FOOTER */
 
     footer {
-      min-height: 100px;
+      min-height: 110px;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     .footer-content {
-      min-height: 100px;
+      min-height: 110px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -415,12 +594,12 @@
 
     .footer-content p {
       color: #5f5f65;
-      font-size: 11px;
+      font-size: 12px;
     }
 
     .footer-logo {
       color: #858589;
-      font-size: 14px;
+      font-size: 16px;
       font-weight: 600;
       letter-spacing: -0.5px;
     }
@@ -432,8 +611,8 @@
       right: 30px;
       bottom: 30px;
       z-index: 200;
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -441,7 +620,7 @@
       border-radius: 7px;
       background: rgba(22, 22, 25, 0.9);
       color: #d5d5d9;
-      font-size: 18px;
+      font-size: 19px;
       opacity: 0;
       visibility: hidden;
       transform: translateY(10px);
@@ -495,28 +674,44 @@
       outline-offset: 3px;
     }
 
+    /* TABLET */
+
+    @media (max-width: 900px) {
+      .price-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .skills-details {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     /* MOBILE */
 
     @media (max-width: 700px) {
       .container {
-        width: min(100% - 36px, 1100px);
+        width: min(100% - 36px, 1160px);
       }
 
       .nav {
-        height: 68px;
+        height: 70px;
       }
 
       .nav-links {
-        gap: 17px;
+        gap: 15px;
       }
 
       .nav-links a {
-        font-size: 11px;
+        font-size: 12px;
       }
 
       .hero {
         min-height: auto;
-        padding: 45px 0 90px;
+        padding: 48px 0 95px;
         justify-content: flex-start;
       }
 
@@ -525,16 +720,51 @@
       }
 
       section {
-        padding: 55px 0;
+        padding: 62px 0;
       }
 
       .card {
-        padding: 25px;
+        padding: 28px;
+      }
+
+      .price-card {
+        padding: 26px;
+      }
+
+      .process-item {
+        padding: 24px;
       }
 
       .back-to-top {
         right: 18px;
         bottom: 18px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .nav-links {
+        gap: 11px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .price-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card {
+        min-height: auto;
+      }
+
+      .skills-details {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .process-list {
+        grid-template-columns: 1fr 1fr;
       }
     }
 
@@ -544,7 +774,7 @@
       }
 
       .nav-links {
-        gap: 13px;
+        gap: 9px;
       }
 
       .nav-links a {
@@ -552,7 +782,7 @@
       }
 
       .hero {
-        padding-top: 30px;
+        padding-top: 34px;
       }
 
       .hero h1 {
@@ -561,6 +791,18 @@
       }
 
       .hero-description {
+        font-size: 14px;
+      }
+
+      .section-heading h2 {
+        font-size: 22px;
+      }
+
+      .card {
+        padding: 24px;
+      }
+
+      .card p {
         font-size: 13px;
       }
 
@@ -573,15 +815,25 @@
       }
 
       .footer-content {
-        min-height: 75px;
+        min-height: 80px;
+      }
+
+      .skills-toggle {
+        padding: 0 19px;
+      }
+
+      .skills-details {
+        padding: 0 19px 24px;
+      }
+
+      .process-list {
+        grid-template-columns: 1fr;
       }
     }
 
     /* TOUCH DEVICES */
 
     @media (hover: none) {
-      /* Сбрасываем залипающий hover у всех элементов */
-
       .nav-links a:hover {
         color: #858589;
       }
@@ -589,6 +841,8 @@
       .hero-button:hover,
       .project-card:hover,
       .card:hover,
+      .price-card:hover,
+      .process-item:hover,
       .social-link:hover,
       .back-to-top:hover {
         transform: none;
@@ -617,10 +871,16 @@
         transform: none;
       }
 
-      .card:hover {
+      .card:hover,
+      .price-card:hover,
+      .process-item:hover {
         background: rgba(20, 20, 23, 0.55);
         border-color: #252529;
         box-shadow: none;
+      }
+
+      .skills-accordion:hover {
+        border-color: #252529;
       }
 
       .social-link:hover {
@@ -635,14 +895,11 @@
         transform: none;
       }
 
-      /* Краткий белый отклик при нажатии */
-
       .nav-links a:active {
         color: #ffffff;
         transition: color 0.15s ease;
       }
 
-      .hero-button:active,
       .project-card:active,
       .social-link:active,
       .back-to-top:active {
@@ -657,12 +914,15 @@
           transform 0.15s ease;
       }
 
-      .hero-button:active .button-arrow,
       .project-card:active .project-arrow,
       .social-link:active .social-arrow {
         color: #ffffff;
         opacity: 1;
         transform: translate(2px, -2px);
+      }
+
+      .skills-toggle:active {
+        background: rgba(255, 255, 255, 0.035);
       }
 
       .back-to-top:active {
@@ -691,12 +951,15 @@
       <nav class="nav-links">
         <a href="#about">Обо мне</a>
         <a href="#projects">Проекты</a>
+        <a href="#pricing">Услуги</a>
         <a href="#contact">Контакты</a>
       </nav>
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
 
     <div class="container">
       <div class="hero">
@@ -710,59 +973,150 @@
         <p class="hero-description">
           HTML / CSS / Практика и обучение
         </p>
-
-        <div class="hero-buttons">
-          <a href="#projects" class="hero-button">
-            Проекты
-            <span class="button-arrow">↗</span>
-          </a>
-
-          <a href="#contact" class="hero-button">
-            Контакты
-            <span class="button-arrow">↗</span>
-          </a>
-        </div>
       </div>
     </div>
 
+    <!-- ABOUT -->
+
     <section id="about">
       <div class="container reveal">
+
         <div class="section-heading">
           <h2>Обо мне</h2>
-          <span class="section-number">01 / 03</span>
+          <span class="section-number">01 / 05</span>
         </div>
 
-        <div class="grid">
-          <div class="card">
-            <div class="card-label">Информация</div>
-            <h3>Сейчас</h3>
-            <p>
-              Изучаю веб-разработку и работаю над собственными проектами.
-              Интересуюсь минималистичным дизайном, цифровой эстетикой
-              и созданием интерфейсов.
-            </p>
-          </div>
+        <div class="card about-card">
+          <div class="card-label">Информация</div>
 
-          <div class="card">
-            <div class="card-label">Навыки</div>
-            <h3>Технологии</h3>
+          <h3>Создаю сайты, в которых важна каждая деталь.</h3>
 
-            <div class="tech-list">
-              <span class="tech-item">HTML</span>
-              <span class="tech-item">CSS</span>
+          <p>
+            Изучаю веб-разработку и создаю современные сайты,
+            уделяя внимание минималистичному дизайну,
+            удобству использования и визуальной эстетике.
+          </p>
+
+          <p>
+            Мне нравится превращать идеи в полноценные цифровые
+            проекты, продумывать структуру страниц и находить
+            баланс между внешним видом и функциональностью.
+          </p>
+
+          <p>
+            Сейчас развиваюсь в веб-разработке, работаю над
+            собственными проектами и открыт к новым задачам.
+          </p>
+        </div>
+
+        <!-- SKILLS ACCORDION -->
+
+        <div class="skills-accordion" id="skillsAccordion">
+
+          <button
+            class="skills-toggle"
+            id="skillsToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="skillsContent"
+          >
+            <span class="skills-toggle-content">
+              <span class="skills-toggle-title">Мои навыки</span>
+              <span class="skills-toggle-description">
+                Технологии, рабочие навыки и инструменты
+              </span>
+            </span>
+
+            <span class="skills-arrow">↓</span>
+          </button>
+
+          <div
+            class="skills-content"
+            id="skillsContent"
+            aria-hidden="true"
+          >
+            <div class="skills-inner">
+              <div class="skills-details">
+
+                <div class="skill-group">
+                  <h4>Технологии</h4>
+
+                  <div class="skill-list">
+                    <div class="skill-item">
+                      <span>HTML</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>CSS</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>JavaScript</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>Python</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h4>Рабочие навыки</h4>
+
+                  <div class="skill-list">
+                    <div class="skill-item">
+                      <span>Адаптивная вёрстка</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>Создание интерфейсов</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>Базовые анимации</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>Работа с макетом</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <h4>Инструменты</h4>
+
+                  <div class="skill-list">
+                    <div class="skill-item">
+                      <span>Visual Studio Code</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>GitHub</span>
+                    </div>
+
+                    <div class="skill-item">
+                      <span>GitHub Pages</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
             </div>
-
-            <p>В процессе изучения</p>
           </div>
+
         </div>
+
       </div>
     </section>
 
+    <!-- PROJECTS -->
+
     <section id="projects">
       <div class="container reveal">
+
         <div class="section-heading">
           <h2>Проекты</h2>
-          <span class="section-number">02 / 03</span>
+          <span class="section-number">02 / 05</span>
         </div>
 
         <div class="grid">
@@ -799,11 +1153,128 @@
       </div>
     </section>
 
+    <!-- PRICING -->
+
+    <section id="pricing">
+      <div class="container reveal">
+
+        <div class="section-heading">
+          <h2>Услуги и цены</h2>
+          <span class="section-number">03 / 05</span>
+        </div>
+
+        <div class="price-grid">
+
+          <div class="price-card">
+            <div class="price-label">01 / Персональный сайт</div>
+
+            <h3>Портфолио</h3>
+
+            <div class="price-value">от 3 000 ₽</div>
+
+            <p>
+              Персональная страница с информацией о человеке,
+              проектами и контактами.
+            </p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-label">02 / Одностраничный сайт</div>
+
+            <h3>Landing Page</h3>
+
+            <div class="price-value">от 4 000 ₽</div>
+
+            <p>
+              Современный сайт для презентации услуги,
+              продукта или небольшого проекта.
+            </p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-label">03 / Для бизнеса</div>
+
+            <h3>Сайт компании</h3>
+
+            <div class="price-value">от 5 000 ₽</div>
+
+            <p>
+              Сайт для небольшого бизнеса с информацией,
+              услугами, контактами и адаптацией под телефон.
+            </p>
+          </div>
+
+        </div>
+
+        <p class="price-note">
+          Указаны стартовые цены. Итоговая стоимость зависит
+          от сложности, количества страниц и необходимых функций.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- WORK PROCESS -->
+
+    <section id="process">
+      <div class="container reveal">
+
+        <div class="section-heading">
+          <h2>Как проходит работа</h2>
+          <span class="section-number">04 / 05</span>
+        </div>
+
+        <div class="process-list">
+
+          <div class="process-item">
+            <span class="process-number">01</span>
+            <h3>Обсуждение</h3>
+            <p>
+              Знакомимся с задачей, обсуждаем идею
+              и необходимые функции.
+            </p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">02</span>
+            <h3>Планирование</h3>
+            <p>
+              Согласовываем структуру сайта,
+              внешний вид и стоимость.
+            </p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">03</span>
+            <h3>Разработка</h3>
+            <p>
+              Создаю сайт, проверяю его работу
+              и адаптацию под устройства.
+            </p>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">04</span>
+            <h3>Результат</h3>
+            <p>
+              Показываю готовый проект,
+              вношу согласованные правки и передаю сайт.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+
     <section id="contact">
       <div class="container reveal">
+
         <div class="section-heading">
           <h2>Контакты</h2>
-          <span class="section-number">03 / 03</span>
+          <span class="section-number">05 / 05</span>
         </div>
 
         <div class="contacts">
@@ -849,12 +1320,16 @@
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
     <div class="container footer-content">
       <p>© 2026 · Личное портфолио</p>
       <span class="footer-logo">KOR.</span>
     </div>
   </footer>
+
+  <!-- BACK TO TOP -->
 
   <button
     class="back-to-top"
@@ -881,6 +1356,20 @@
 
     document.querySelectorAll('.reveal').forEach((element) => {
       observer.observe(element);
+    });
+
+
+    // Раскрытие навыков
+
+    const skillsAccordion = document.getElementById('skillsAccordion');
+    const skillsToggle = document.getElementById('skillsToggle');
+    const skillsContent = document.getElementById('skillsContent');
+
+    skillsToggle.addEventListener('click', () => {
+      const isOpen = skillsAccordion.classList.toggle('open');
+
+      skillsToggle.setAttribute('aria-expanded', isOpen);
+      skillsContent.setAttribute('aria-hidden', !isOpen);
     });
 
 
