@@ -831,6 +831,42 @@
       }
     }
 
+    /* MOBILE ACCORDION FIX */
+
+    @media (max-width: 540px) {
+      .skills-accordion {
+        isolation: isolate;
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+      }
+
+      .skills-content,
+      .skills-inner {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+        background: transparent;
+      }
+
+      .skills-content {
+        overflow: hidden;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+
+      .skills-inner {
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+        -webkit-mask-image: -webkit-radial-gradient(white, black);
+      }
+
+      .skills-details {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+      }
+    }
+
     /* TOUCH DEVICES */
 
     @media (hover: none) {
